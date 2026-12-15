@@ -1,7 +1,7 @@
 import { useId, useState } from 'react'
 
 const linkClassName =
-  'rounded-sm text-sm font-medium text-slate-200 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300'
+  'inline-flex min-h-11 items-center border-b-2 border-transparent text-sm font-semibold text-white transition-colors hover:border-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white'
 
 function Navbar({ items }) {
   const [isOpen, setIsOpen] = useState(false)
@@ -10,17 +10,17 @@ function Navbar({ items }) {
   const brandHref = items.find(({ href }) => href === '#beranda')?.href
 
   return (
-    <header className="border-b border-slate-800 bg-slate-950 text-white">
+    <header className="border-b border-white/20 bg-black text-white">
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-6 px-6 py-4 sm:px-10">
         {brandHref ? (
           <a
             href={brandHref}
-            className="rounded-sm text-lg font-semibold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
+            className="inline-flex min-h-11 items-center text-xl font-semibold tracking-[-0.04em] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
             Kodela Studio
           </a>
         ) : (
-          <span className="text-lg font-semibold tracking-tight">Kodela Studio</span>
+          <span className="inline-flex min-h-11 items-center text-xl font-semibold tracking-[-0.04em]">Kodela Studio</span>
         )}
 
         {items.length > 0 && (
@@ -48,7 +48,7 @@ function Navbar({ items }) {
             aria-expanded={isOpen}
             aria-controls={panelId}
             onClick={() => setIsOpen((open) => !open)}
-            className="flex size-10 flex-col items-center justify-center gap-1.5 rounded-md border border-slate-600 text-white hover:border-cyan-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300 md:hidden"
+            className="flex size-11 flex-col items-center justify-center gap-1.5 border border-white/50 text-white hover:border-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white md:hidden"
           >
             <span aria-hidden="true" className="h-0.5 w-5 bg-current" />
             <span aria-hidden="true" className="h-0.5 w-5 bg-current" />
@@ -61,9 +61,9 @@ function Navbar({ items }) {
         <nav
           id={panelId}
           aria-label="Navigasi mobile"
-          className={isOpen ? 'border-t border-slate-800 px-6 py-4 sm:px-10 md:hidden' : 'hidden'}
+          className={isOpen ? 'border-t border-white/20 px-6 py-4 sm:px-10 md:hidden' : 'hidden'}
         >
-          <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-1">
             {items.map(({ label, href }) => (
               <a key={href} href={href} className={linkClassName} onClick={() => setIsOpen(false)}>
                 {label}

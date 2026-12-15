@@ -3,14 +3,14 @@ import { projectList } from '../data/project-list.js'
 
 function PortfolioSection() {
   return (
-    <section id="portofolio" aria-labelledby="portfolio-heading" className="bg-white py-20 sm:py-24 lg:py-28">
+    <section id="portofolio" aria-labelledby="portfolio-heading" className="glass-ambient glass-ambient--portfolio py-20 sm:py-24 lg:py-32">
       <div className="mx-auto w-full max-w-7xl px-6 sm:px-10">
-        <h2 id="portfolio-heading" className="text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
+        <h2 id="portfolio-heading" className="text-4xl font-semibold tracking-[-0.04em] text-ink sm:text-5xl">
           Portofolio
         </h2>
 
         {projectList.length > 0 ? (
-          <ul className="mt-12 grid gap-6 md:grid-cols-2">
+          <ul className="mt-14 grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
             {projectList.map(({ id, title, description, imageSrc, imageAlt, projectUrl }) => (
               <li key={id}>
                 <PortfolioCard
@@ -24,7 +24,7 @@ function PortfolioSection() {
             ))}
           </ul>
         ) : (
-          <p className="mt-12 rounded-2xl border border-dashed border-slate-300 bg-slate-50 px-6 py-12 text-center leading-relaxed text-slate-700">
+          <p className="glass-panel mt-12 rounded-2xl px-7 py-10 leading-relaxed text-muted">
             Belum ada proyek yang ditampilkan saat ini.
           </p>
         )}
