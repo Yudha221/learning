@@ -29,7 +29,7 @@ function PortfolioCard({ title, description, imageSrc, imageAlt = '', projectUrl
         />
       ) : (
         <p className="mb-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.12em] text-muted">
-          <span aria-hidden="true" className="size-2 rotate-45 bg-accent" />
+          <span aria-hidden="true" className="size-2 rotate-45 bg-highlight" />
           Pratinjau tidak tersedia
         </p>
       )}
@@ -40,7 +40,7 @@ function PortfolioCard({ title, description, imageSrc, imageAlt = '', projectUrl
         {projectHref && (
           <a
             href={projectHref}
-            className="mt-7 w-fit border-b border-accent pb-1 font-semibold text-ink hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+            className="mt-7 w-fit border-b border-accent pb-1 font-semibold text-ink transition-colors hover:border-highlight hover:text-highlight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-highlight"
           >
             Lihat proyek {title}
           </a>
