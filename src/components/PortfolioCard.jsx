@@ -17,29 +17,30 @@ function PortfolioCard({ title, description, imageSrc, imageAlt = '', projectUrl
   const projectHref = getProjectHref(projectUrl)
 
   return (
-    <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-      <div className="flex aspect-[16/10] items-center justify-center bg-slate-100">
-        {showImage ? (
-          <img
-            src={imageSrc}
-            alt={imageAlt}
-            loading="lazy"
-            decoding="async"
-            onError={() => setFailedImageSrc(imageSrc)}
-            className="h-full w-full object-cover"
-          />
-        ) : (
-          <span className="px-6 text-center text-sm font-medium text-slate-600">Pratinjau tidak tersedia</span>
-        )}
-      </div>
+    <article className="glass-panel flex h-full flex-col rounded-2xl p-7">
+      {showImage ? (
+        <img
+          src={imageSrc}
+          alt={imageAlt}
+          loading="lazy"
+          decoding="async"
+          onError={() => setFailedImageSrc(imageSrc)}
+          className="mb-6 aspect-[16/10] w-full object-cover"
+        />
+      ) : (
+        <p className="mb-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.12em] text-muted">
+          <span aria-hidden="true" className="size-2 rotate-45 bg-accent" />
+          Pratinjau tidak tersedia
+        </p>
+      )}
 
-      <div className="flex flex-1 flex-col p-7 sm:p-8">
-        <h3 className="text-2xl font-semibold tracking-tight text-slate-950">{title}</h3>
-        <p className="mt-4 flex-1 leading-relaxed text-slate-700">{description}</p>
+      <div className="flex flex-1 flex-col">
+        <h3 className="max-w-sm text-2xl font-semibold leading-snug tracking-[-0.03em] text-ink">{title}</h3>
+        <p className="mt-4 flex-1 leading-relaxed text-muted">{description}</p>
         {projectHref && (
           <a
             href={projectHref}
-            className="mt-7 w-fit rounded-sm font-semibold text-cyan-800 underline decoration-cyan-600/50 underline-offset-4 hover:text-cyan-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-700"
+            className="mt-7 w-fit border-b border-accent pb-1 font-semibold text-ink hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
           >
             Lihat proyek {title}
           </a>
