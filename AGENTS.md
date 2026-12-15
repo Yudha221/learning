@@ -53,7 +53,7 @@ Aturan ini berlaku untuk seluruh repository. Gunakan sebagai panduan kerja tetap
 
 ## Verifikasi dan laporan
 
-- Pilih pemeriksaan sesuai perubahan. Untuk perubahan aplikasi, jalankan `npm.cmd run lint` dan `npm.cmd run build`, lalu cek perilaku di browser bila hasil visual atau interaksi berubah.
+- Pilih pemeriksaan sesuai perubahan. Untuk perubahan aplikasi, jalankan `npm.cmd run lint` dan `npm.cmd run build`, lalu cek perilaku di browser bila hasil visual atau interaksi berubah. Jika pengguna memilih memeriksa UI sendiri, pemeriksaan browser boleh diserahkan langsung kepada pengguna; laporkan bagian itu sebagai belum diverifikasi oleh agent sampai hasilnya diberikan.
 - Untuk dokumentasi saja, periksa isi, tautan lokal, dan diff. Tidak perlu menjalankan build aplikasi.
 - Tinjau diff akhir dan pastikan hanya file yang terkait tugas yang berubah. Hentikan server lokal yang dijalankan untuk pemeriksaan.
 - Laporkan apa yang berubah, pemeriksaan yang benar-benar dijalankan beserta hasilnya, dan batas verifikasi yang masih ada. Jangan mengklaim sesuatu sudah diuji jika belum.
