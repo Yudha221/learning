@@ -7,7 +7,7 @@ function Hero() {
             id="hero-heading"
             className="max-w-[16ch] text-balance text-[clamp(2.75rem,5.2vw,5rem)] font-semibold leading-[1.08] tracking-[-0.04em]"
           >
-            Website Profesional untuk Bisnis yang Terus <span className="text-accent">Berkembang</span>
+            Website Profesional untuk Bisnis yang Terus <span className="text-highlight">Berkembang</span>
           </h1>
 
           <div className="glass-panel rounded-3xl p-7 sm:p-8">
@@ -16,7 +16,7 @@ function Hero() {
             </p>
             <a
               href="#layanan"
-              className="mt-8 inline-flex min-h-11 items-center gap-3 border-b border-accent pb-1 font-semibold text-ink transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+              className="mt-8 inline-flex min-h-11 items-center gap-3 rounded-lg bg-accent px-4 py-2 font-semibold text-canvas transition-colors hover:bg-highlight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-highlight"
             >
               Lihat layanan
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="size-5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
