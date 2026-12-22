@@ -2,11 +2,14 @@ import Navbar from './components/Navbar.jsx'
 import Hero from './sections/Hero.jsx'
 import ServicesSection from './sections/ServicesSection.jsx'
 import PortfolioSection from './sections/PortfolioSection.jsx'
+import WhyChooseUsSection from './sections/WhyChooseUsSection.jsx'
+import { benefitList } from './data/benefit-list.js'
 
 const navigationItems = [
   { label: 'Beranda', href: '#beranda' },
   { label: 'Layanan', href: '#layanan' },
   { label: 'Portofolio', href: '#portofolio' },
+  ...(benefitList.length > 0 ? [{ label: 'Keunggulan', href: '#keunggulan' }] : []),
 ]
 
 function App() {
@@ -17,6 +20,7 @@ function App() {
         <Hero />
         <ServicesSection />
         <PortfolioSection />
+        <WhyChooseUsSection benefits={benefitList} />
       </main>
       <footer className="bg-canvas text-ink">
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-6 border-t border-highlight/20 px-6 py-10 sm:flex-row sm:items-end sm:justify-between sm:px-10">
