@@ -4,8 +4,10 @@ import ServicesSection from './sections/ServicesSection.jsx'
 import PortfolioSection from './sections/PortfolioSection.jsx'
 import WhyChooseUsSection from './sections/WhyChooseUsSection.jsx'
 import WorkProcessSection from './sections/WorkProcessSection.jsx'
+import FAQSection from './sections/FAQSection.jsx'
 import { benefitList } from './data/benefit-list.js'
 import { processList } from './data/process-list.js'
+import { faqList } from './data/faq-list.js'
 
 const navigationItems = [
   { label: 'Beranda', href: '#beranda' },
@@ -13,6 +15,7 @@ const navigationItems = [
   { label: 'Portofolio', href: '#portofolio' },
   ...(benefitList.length > 0 ? [{ label: 'Keunggulan', href: '#keunggulan' }] : []),
   ...(processList.length > 0 ? [{ label: 'Proses', href: '#proses' }] : []),
+  ...(faqList.length > 0 ? [{ label: 'FAQ', href: '#faq' }] : []),
 ]
 
 function App() {
@@ -25,6 +28,7 @@ function App() {
         <PortfolioSection />
         <WhyChooseUsSection benefits={benefitList} />
         <WorkProcessSection processes={processList} />
+        <FAQSection faqs={faqList} />
       </main>
       <footer className="bg-canvas text-ink">
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-6 border-t border-highlight/20 px-6 py-10 sm:flex-row sm:items-end sm:justify-between sm:px-10">
