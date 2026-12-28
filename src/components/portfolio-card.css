@@ -1,0 +1,10 @@
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .portfolio-preview > :is(img, .demo-preview) {
+    transform: scale(1.05);
+    transition: transform 400ms ease-out;
+  }
+
+  .portfolio-preview:hover > :is(img, .demo-preview) {
+    transform: scale(1);
+  }
+}

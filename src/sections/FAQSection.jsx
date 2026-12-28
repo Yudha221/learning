@@ -11,15 +11,15 @@ function FAQSection({ faqs }) {
   }
 
   return (
-    <section id="faq" aria-labelledby="faq-heading" className="glass-ambient glass-ambient--services py-20 text-ink sm:py-24 lg:py-32">
-      <div className="mx-auto w-full max-w-7xl px-6 sm:px-10">
-        <h2 id="faq-heading" className="max-w-2xl text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
-          Pertanyaan yang Sering Diajukan
+    <section id="faq" aria-labelledby="faq-heading" className="page-section bg-surface">
+      <div className="page-container grid gap-10 lg:grid-cols-[minmax(0,0.65fr)_minmax(0,1.35fr)] lg:gap-16">
+        <h2 id="faq-heading" className="section-title max-w-sm">
+          Pertanyaan yang sering diajukan
         </h2>
 
-        <ul className="mt-12 grid max-w-3xl gap-4 sm:mt-14">
+        <ul className="border-t border-line">
           {faqs.map(({ id, question, answer }) => (
-            <li key={id} className="min-w-0">
+            <li key={id} className="min-w-0 border-b border-line">
               <FAQItem
                 question={question}
                 answer={answer}

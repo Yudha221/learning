@@ -1,20 +1,23 @@
 export const projectList = [
   {
     id: 'demo-website-profil-usaha',
-    title: 'Demo Website Profil Usaha',
+    preview: 'website',
+    title: 'Demo website profil usaha',
     description:
-      'Contoh proyek website untuk memperkenalkan usaha, layanan, dan informasi kontak dalam tampilan yang mudah dibaca.',
+      'Pengunjung bisa mengenal usaha Anda, melihat layanan, dan menemukan informasi kontak di satu halaman.',
   },
   {
     id: 'demo-katalog-produk',
-    title: 'Demo Katalog Produk',
+    preview: 'catalog',
+    title: 'Demo katalog produk',
     description:
-      'Contoh proyek katalog digital untuk menampilkan produk, kategori, dan detail produk secara terstruktur.',
+      'Pengunjung bisa memilih kategori lalu melihat detail dan harga tiap produk.',
   },
   {
     id: 'demo-dashboard-operasional',
-    title: 'Demo Dashboard Operasional',
+    preview: 'dashboard',
+    title: 'Demo dashboard operasional',
     description:
-      'Contoh proyek aplikasi web untuk merangkum data dan membantu pengguna memantau aktivitas operasional.',
+      'Tim Anda bisa memantau jumlah pesanan harian dan melihat pesanan yang masih diproses.',
   },
 ]

@@ -1,12 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-canvas: #0b1220;
-  --color-surface: #14243d;
-  --color-accent: #3b82f6;
-  --color-highlight: #93c5fd;
-  --color-ink: #f8fafc;
-  --color-muted: #94a3b8;
+  --font-sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --color-canvas: #101318;
+  --color-surface: #181c23;
+  --color-raised: #222832;
+  --color-accent: #8bb7ff;
+  --color-ink: #f1f3f6;
+  --color-secondary: #b3bac5;
+  --color-muted: #8e99a8;
+  --color-line: #ffffff1a;
 }
 
 html {
@@ -17,60 +20,40 @@ html {
 body {
   min-width: 320px;
   background: var(--color-canvas);
-}
-
-body::after {
-  position: fixed;
-  z-index: 50;
-  pointer-events: none;
-  inset: 0;
-  background: url('/grain.svg') repeat;
-  content: '';
-  mix-blend-mode: multiply;
-  opacity: 0.06;
-}
-
-.glass-ambient {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-}
-
-.glass-ambient--hero {
-  background: radial-gradient(ellipse at 84% 36%, color-mix(in srgb, var(--color-accent) 24%, transparent), transparent 58%),
-    var(--color-canvas);
-}
-
-.glass-ambient--services {
-  background: radial-gradient(ellipse at 12% 8%, color-mix(in srgb, var(--color-highlight) 7%, transparent), transparent 52%),
-    var(--color-surface);
-}
-
-.glass-ambient--portfolio {
-  background: radial-gradient(ellipse at 85% 20%, color-mix(in srgb, var(--color-accent) 14%, transparent), transparent 55%),
-    var(--color-canvas);
-}
-
-.glass-panel {
-  border: 1px solid color-mix(in srgb, var(--color-highlight) 20%, transparent);
-  background-color: color-mix(in srgb, var(--color-surface) 80%, transparent);
-  box-shadow: 0 18px 48px -30px var(--color-canvas);
-  backdrop-filter: blur(24px);
-}
-
-.glass-panel--alternate {
-  background-image: linear-gradient(145deg, color-mix(in srgb, var(--color-accent) 12%, transparent), transparent 75%);
-}
-
-@supports not (backdrop-filter: blur(1px)) {
-  .glass-panel {
-    background-color: var(--color-surface);
-  }
+  color: var(--color-ink);
+  font-family: var(--font-sans);
 }
 
 ::selection {
-  background: var(--color-highlight);
+  background: var(--color-accent);
   color: var(--color-canvas);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+@layer components {
+  .page-container {
+    @apply mx-auto w-full max-w-7xl px-6 sm:px-10;
+  }
+
+  .page-section {
+    @apply border-t border-line py-16 sm:py-20 lg:py-24;
+  }
+
+  .section-title {
+    @apply text-3xl font-medium leading-[1.15] tracking-[-0.025em] sm:text-[2.75rem];
+  }
+
+  .text-link {
+    @apply inline-flex min-h-11 w-fit items-center gap-2 text-sm font-medium text-accent transition-colors duration-150 hover:text-ink;
+  }
+
+  .primary-button {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-accent px-5 font-medium text-canvas transition-colors duration-150 hover:bg-ink;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

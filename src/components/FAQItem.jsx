@@ -4,24 +4,24 @@ function FAQItem({ question, answer, isOpen, onToggle }) {
   const panelId = useId()
 
   return (
-    <div className={`glass-panel min-w-0 ${isOpen ? 'glass-panel--alternate border-highlight/50' : ''}`}>
+    <div className="min-w-0">
       <h3>
         <button
           type="button"
           aria-expanded={isOpen}
           aria-controls={panelId}
           onClick={onToggle}
-          className="flex min-h-11 w-full cursor-pointer items-center justify-between gap-4 px-5 py-5 text-left text-lg font-semibold leading-snug text-ink hover:text-highlight focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-highlight sm:px-7 sm:text-xl"
+          className="flex min-h-16 w-full cursor-pointer items-center justify-between gap-4 py-5 text-left text-lg font-medium leading-snug transition-colors duration-150 hover:text-accent"
         >
           <span className="min-w-0 wrap-anywhere">{question}</span>
-          <span aria-hidden="true" className="relative flex size-8 shrink-0 items-center justify-center border border-highlight/30 text-highlight">
-            <span className="absolute h-0.5 w-3.5 bg-current" />
-            {!isOpen && <span className="absolute h-3.5 w-0.5 bg-current" />}
-          </span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="size-[18px] shrink-0 text-muted" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round">
+            <path d="M5 12h14" />
+            {!isOpen && <path d="M12 5v14" />}
+          </svg>
         </button>
       </h3>
-      <div id={panelId} hidden={!isOpen} className="px-5 pb-6 sm:px-7">
-        <p className="max-w-3xl leading-relaxed wrap-anywhere text-muted">{answer}</p>
+      <div id={panelId} hidden={!isOpen} className="pb-6 pr-8">
+        <p className="leading-relaxed wrap-anywhere text-secondary">{answer}</p>
       </div>
     </div>
   )

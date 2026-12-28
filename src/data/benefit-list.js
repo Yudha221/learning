@@ -1,19 +1,19 @@
 export const benefitList = [
   {
     id: 'business-needs',
-    title: 'Sesuai Kebutuhan Bisnis',
+    title: 'Sesuai kebutuhan bisnis',
     description:
       'Website dan aplikasi web dirancang mengikuti kebutuhan serta alur kerja bisnis Anda.',
   },
   {
     id: 'modern-design',
-    title: 'Desain Modern',
+    title: 'Informasi yang jelas',
     description:
-      'Tampilan yang profesional dan terstruktur untuk membantu menyampaikan informasi bisnis dengan jelas.',
+      'Kami menyusun informasi agar pengunjung mudah memahami layanan dan produk Anda.',
   },
   {
     id: 'ease-of-use',
-    title: 'Mudah Digunakan',
+    title: 'Mudah digunakan',
     description:
       'Struktur dan antarmuka dirancang agar pengguna dapat menemukan informasi dan menjalankan aktivitas dengan mudah.',
   },

@@ -1,14 +1,14 @@
 export const serviceList = [
   {
     id: 'website-bisnis',
-    title: 'Website Bisnis',
+    title: 'Website bisnis',
     description:
-      'Website untuk memperkenalkan bisnis, menyajikan informasi layanan, dan memudahkan pengunjung mengenal apa yang Anda tawarkan.',
+      'Tampilkan profil usaha, layanan, dan informasi kontak agar calon pelanggan mudah menemukan penawaran Anda.',
   },
   {
     id: 'aplikasi-web-kustom',
-    title: 'Aplikasi Web Kustom',
+    title: 'Aplikasi web kustom',
     description:
-      'Aplikasi berbasis web yang dirancang mengikuti kebutuhan dan alur kerja bisnis Anda.',
+      'Kami menyesuaikan fitur dengan cara kerja tim Anda, misalnya untuk mencatat pesanan dan memantau statusnya.',
   },
 ]

@@ -4,13 +4,12 @@ function WhyChooseUsSection({ benefits }) {
   if (benefits.length === 0) return null
 
   return (
-    <section id="keunggulan" aria-labelledby="benefits-heading" className="glass-ambient glass-ambient--services py-20 text-ink sm:py-24 lg:py-32">
-      <div className="mx-auto w-full max-w-7xl px-6 sm:px-10">
-        <h2 id="benefits-heading" className="max-w-2xl text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
-          Mengapa Memilih Kodela Studio?
+    <section id="keunggulan" aria-labelledby="benefits-heading" className="page-section bg-surface">
+      <div className="page-container grid gap-10 lg:grid-cols-[minmax(0,0.65fr)_minmax(0,1.35fr)] lg:gap-16">
+        <h2 id="benefits-heading" className="section-title max-w-sm">
+          Apa yang kami utamakan
         </h2>
-
-        <ul className="mt-12 grid gap-5 sm:mt-14 md:grid-cols-2 xl:grid-cols-4">
+        <ul className="grid gap-x-8 gap-y-8 sm:grid-cols-2">
           {benefits.map(({ id, title, description }) => (
             <li key={id} className="min-w-0">
               <BenefitCard title={title} description={description} />

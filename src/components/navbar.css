@@ -1,0 +1,54 @@
+.desktop-navbar {
+  position: fixed;
+  z-index: 20;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  align-items: center;
+  padding: 6px;
+  border: 1px solid #ffffff24;
+  border-radius: 999px;
+  background: var(--color-surface);
+  box-shadow: 0 8px 24px #00000030;
+}
+
+.navbar-reveal {
+  display: grid;
+  grid-template-columns: 1fr;
+  white-space: nowrap;
+  transition: grid-template-columns 240ms ease, opacity 160ms ease;
+}
+
+.navbar-reveal > * {
+  min-width: 0;
+  overflow: clip;
+}
+
+.desktop-navbar[data-compact="true"]:not(:has(:focus-visible)) .navbar-reveal {
+  grid-template-columns: 0fr;
+  opacity: 0;
+}
+
+@media (hover: hover) {
+  .desktop-navbar[data-compact="true"]:hover .navbar-reveal {
+    grid-template-columns: 1fr;
+    opacity: 1;
+  }
+}
+
+.desktop-navbar a:focus-visible {
+  outline-offset: -2px;
+}
+
+@media (width < 64rem) {
+  html {
+    scroll-padding-top: 5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar-reveal {
+    transition: none;
+  }
+}

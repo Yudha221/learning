@@ -6,7 +6,7 @@ export const processList = [
   },
   {
     id: 'planning',
-    title: 'Analisis & Perencanaan',
+    title: 'Analisis dan perencanaan',
     description: 'Menentukan kebutuhan fitur, ruang lingkup, dan pendekatan pengembangan.',
   },
   {
@@ -21,23 +21,23 @@ export const processList = [
   },
   {
     id: 'internal-testing',
-    title: 'Pengujian Internal',
+    title: 'Pengujian internal',
     description: 'Memeriksa fungsi, responsivitas, dan kualitas aplikasi.',
   },
   {
     id: 'uat',
-    title: 'User Acceptance Testing (UAT)',
+    title: 'Validasi bersama Anda (UAT)',
     description:
-      'Melibatkan klien untuk memvalidasi hasil sesuai kebutuhan yang disepakati. Temuan ditindaklanjuti sebelum persetujuan.',
+      'Anda mencoba website atau aplikasi. Kami menindaklanjuti masukan Anda sebelum meminta persetujuan.',
   },
   {
     id: 'launch',
-    title: 'Launch',
-    description: 'Mempublikasikan website atau aplikasi setelah memperoleh persetujuan UAT.',
+    title: 'Publikasi',
+    description: 'Kami memublikasikan website atau aplikasi setelah Anda menyetujui hasil pengujian.',
   },
   {
     id: 'handover',
-    title: 'Handover',
+    title: 'Serah terima',
     description: 'Menyerahkan hasil pekerjaan, akses, dan dokumentasi sesuai kesepakatan.',
   },
 ]

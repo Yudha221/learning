@@ -4,15 +4,15 @@ function WorkProcessSection({ processes }) {
   if (processes.length === 0) return null
 
   return (
-    <section id="proses" aria-labelledby="process-heading" className="glass-ambient glass-ambient--portfolio py-20 text-ink sm:py-24 lg:py-32">
-      <div className="mx-auto w-full max-w-7xl px-6 sm:px-10">
-        <h2 id="process-heading" className="max-w-2xl text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
-          Proses Kerja Kami
-        </h2>
-
-        <ol role="list" className="mt-12 max-w-3xl list-none sm:mt-14">
+    <section id="proses" aria-labelledby="process-heading" className="page-section">
+      <div className="page-container">
+        <h2 id="process-heading" className="section-title max-w-lg">Dari konsultasi hingga serah terima</h2>
+        <p className="mt-4 max-w-lg leading-relaxed text-secondary">
+          Setiap proyek mencakup pembahasan kebutuhan dan validasi hasil bersama Anda.
+        </p>
+        <ol role="list" className="mt-10 grid list-none gap-x-8 border-t border-line sm:grid-cols-2 lg:mt-12">
           {processes.map(({ id, title, description }, index) => (
-            <li key={id} className="group min-w-0">
+            <li key={id} className="min-w-0 border-b border-line">
               <ProcessStep number={index + 1} title={title} description={description} />
             </li>
           ))}

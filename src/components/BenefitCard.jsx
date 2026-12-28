@@ -1,8 +1,8 @@
 function BenefitCard({ title, description }) {
   return (
-    <article className="h-full rounded-2xl border border-highlight/35 bg-canvas p-7 text-ink shadow-lg shadow-canvas/40 sm:p-8">
-      <h3 className="text-2xl font-semibold leading-snug tracking-[-0.03em] wrap-anywhere">{title}</h3>
-      <p className="mt-4 leading-relaxed text-muted wrap-anywhere">{description}</p>
+    <article className="h-full border-t border-line pt-5">
+      <h3 className="text-xl font-medium leading-snug wrap-anywhere">{title}</h3>
+      <p className="mt-3 leading-relaxed text-secondary wrap-anywhere">{description}</p>
     </article>
   )
 }
