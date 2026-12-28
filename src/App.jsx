@@ -1,7 +1,12 @@
+import { useLayoutEffect, useRef } from 'react'
+import { gsap } from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Navbar from './components/Navbar.jsx'
 import Hero from './sections/Hero.jsx'
 import ServicesSection from './sections/ServicesSection.jsx'
 import PortfolioSection from './sections/PortfolioSection.jsx'
+
+gsap.registerPlugin(ScrollTrigger)
 
 const navigationItems = [
   { label: 'Beranda', href: '#beranda' },
@@ -10,10 +15,66 @@ const navigationItems = [
 ]
 
 function App() {
+  const mainRef = useRef(null)
+
+  useLayoutEffect(() => {
+    const media = gsap.matchMedia()
+
+    media.add('(prefers-reduced-motion: no-preference)', () => {
+      const revealOptions = {
+        opacity: 0,
+        duration: 0.75,
+        ease: 'power2.out',
+        clearProps: 'opacity,transform',
+      }
+      const triggerOptions = {
+        start: 'top bottom',
+        end: 'bottom top',
+        toggleActions: 'play reset play reset',
+      }
+      const delay = 0.12
+      const stagger = 0.18
+      const heroItems = mainRef.current.querySelectorAll('[data-hero-reveal]')
+
+      gsap.from(heroItems, {
+        ...revealOptions,
+        y: 28,
+        delay,
+        stagger,
+        scrollTrigger: {
+          trigger: heroItems[0].closest('section'),
+          ...triggerOptions,
+        },
+      })
+
+      const items = mainRef.current.querySelectorAll('[data-reveal] > li')
+
+      items.forEach((item) => {
+        const isSecondInPair = item.matches(':nth-child(even)')
+
+        gsap.from(item, {
+          ...revealOptions,
+          y: 20,
+          delay: isSecondInPair ? delay + stagger : delay,
+          scrollTrigger: {
+            trigger: item,
+            ...triggerOptions,
+          },
+        })
+      })
+    })
+
+    return () => media.revert()
+  }, [])
+
   return (
     <>
       <Navbar items={navigationItems} />
+<<<<<<< Updated upstream
       <main id="beranda" className="bg-canvas text-ink">
+=======
+      <main ref={mainRef} id="beranda" className="bg-canvas text-ink lg:scroll-mt-20">
+>>>>>>> Stashed changes
         <Hero />
         <ServicesSection />
         <PortfolioSection />

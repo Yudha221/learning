@@ -14,8 +14,13 @@ function ServicesSection() {
           </p>
         </div>
 
+<<<<<<< Updated upstream
         <ul className="mt-12 grid gap-5 md:grid-cols-2 sm:mt-14">
           {serviceList.map(({ id, title, description }, index) => (
+=======
+        <ul data-reveal className="mt-10 grid gap-4 md:grid-cols-2 lg:mt-12">
+          {serviceList.map(({ id, title, description }) => (
+>>>>>>> Stashed changes
             <li key={id}>
               <ServiceCard title={title} description={description} alternate={index % 2 === 1} />
             </li>
