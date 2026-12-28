@@ -3,14 +3,10 @@ import { projectList } from '../data/project-list.js'
 
 function PortfolioSection() {
   return (
-    <section id="portofolio" aria-labelledby="portfolio-heading" className="glass-ambient glass-ambient--portfolio py-20 sm:py-24 lg:py-32">
-      <div className="mx-auto w-full max-w-7xl px-6 sm:px-10">
-        <h2 id="portfolio-heading" className="text-4xl font-semibold tracking-[-0.04em] text-ink sm:text-5xl">
-          Portofolio
-        </h2>
-
+    <section id="portofolio" aria-labelledby="portfolio-heading" className="page-section">
+      <div className="page-container">
+        <h2 id="portfolio-heading" className="section-title">Portofolio</h2>
         {projectList.length > 0 ? (
-<<<<<<< Updated upstream
           <ul className="mt-14 grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
             {projectList.map(({ id, title, description, imageSrc, imageAlt, projectUrl }) => (
               <li key={id}>
@@ -24,7 +20,6 @@ function PortfolioSection() {
               </li>
             ))}
           </ul>
-=======
           <>
             <p className="mt-4 max-w-2xl leading-relaxed text-secondary">
               Tiga contoh antarmuka dengan data ilustrasi
@@ -44,9 +39,11 @@ function PortfolioSection() {
               ))}
             </ul>
           </>
->>>>>>> Stashed changes
+ ui-revision
+ Stashed changes
+ main
         ) : (
-          <p className="glass-panel mt-12 rounded-2xl px-7 py-10 leading-relaxed text-muted">
+          <p className="mt-8 border-t border-line py-6 leading-relaxed text-secondary">
             Belum ada proyek yang ditampilkan saat ini.
           </p>
         )}

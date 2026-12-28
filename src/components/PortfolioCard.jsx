@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import DemoPreview from './DemoPreview.jsx'
+import './portfolio-card.css'
 
 function getProjectHref(url) {
   if (typeof url !== 'string') return null
@@ -11,7 +13,7 @@ function getProjectHref(url) {
   }
 }
 
-function PortfolioCard({ title, description, imageSrc, imageAlt = '', projectUrl }) {
+function PortfolioCard({ title, description, imageSrc, imageAlt = '', projectUrl, preview }) {
   const [failedImageSrc, setFailedImageSrc] = useState(null)
   const showImage = imageSrc && failedImageSrc !== imageSrc
   const projectHref = getProjectHref(projectUrl)
